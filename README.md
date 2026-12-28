@@ -2,29 +2,37 @@
 
 Use [Project Notes](https://github.com/kestermckinney/ProjectNotes) from Claude and ChatGPT. Ask "What are my overdue items?", "Summarize last week's notes for P-1042" or "Add an action item for Dana, due Friday", and the assistant works with the Project Notes app on your computer.
 
-It works with Claude Code, Claude Desktop, ChatGPT desktop and Codex, on macOS, Windows and Linux. There is nothing else to install.
+It works with Claude Code, Claude Desktop, ChatGPT desktop and Codex, on macOS, Windows and Linux.
 
 ## Install
 
-**1. Turn on the API.** In Project Notes, open **Settings > Preferences** and check **Enable the API**. If the option is missing, update Project Notes. The Mac App Store version does not have it.
+Run one command. It downloads the latest release and adds Project Notes to every supported AI application on your computer. It does not need administrator rights.
 
-**2. Run one command.** It finds the AI applications you have and adds Project Notes to each.
-
-macOS or Linux, in Terminal:
+**macOS or Linux**, in Terminal:
 
 ```sh
 curl -fsSL https://github.com/kestermckinney/ProjectNotesMCP/releases/latest/download/install.sh | sh
 ```
 
-Windows, in PowerShell:
+**Windows**, in PowerShell:
 
 ```powershell
 irm https://github.com/kestermckinney/ProjectNotesMCP/releases/latest/download/install.ps1 | iex
 ```
 
-**3. Restart your AI application.** Quit Claude Desktop or ChatGPT completely and open it again. In a terminal application, start a new session.
+Then:
 
-Run the same command again to update.
+1. **Turn on the API.** In Project Notes, open **Settings > Preferences** and check **Enable the API**. This needs Project Notes 6.5.5 or later. The Mac App Store version does not have the option.
+2. **Restart your AI application.** Quit Claude Desktop or ChatGPT completely and open it again. In a terminal application, start a new session.
+3. **Try it.** Ask "What are my open items?"
+
+To update, run the same command again. The download is checked against the release's `SHA256SUMS` before it runs.
+
+To add Project Notes to only some applications on macOS or Linux, name them. The choices are `claude-code`, `claude-desktop` and `chatgpt`, which includes Codex:
+
+```sh
+curl -fsSL https://github.com/kestermckinney/ProjectNotesMCP/releases/latest/download/install.sh | sh -s -- --app claude-code,chatgpt
+```
 
 ### Claude Desktop without a terminal
 
