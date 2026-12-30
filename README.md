@@ -1,5 +1,10 @@
 # Project Notes MCP
 
+[![Latest release](https://img.shields.io/github/v/release/kestermckinney/ProjectNotesMCP?style=flat-square)](https://github.com/kestermckinney/ProjectNotesMCP/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/kestermckinney/ProjectNotesMCP/total?style=flat-square)](https://github.com/kestermckinney/ProjectNotesMCP/releases)
+[![License](https://img.shields.io/github/license/kestermckinney/ProjectNotesMCP?style=flat-square)](LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/kestermckinney/ProjectNotesMCP/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/kestermckinney/ProjectNotesMCP/actions/workflows/ci.yml)
+
 Use [Project Notes](https://github.com/kestermckinney/ProjectNotes) from Claude and ChatGPT. Ask "What are my overdue items?", "Summarize last week's notes for P-1042" or "Add an action item for Dana, due Friday", and the assistant works with the Project Notes app on your computer.
 
 It works with Claude Code, Claude Desktop, ChatGPT desktop and Codex, on macOS, Windows and Linux.
